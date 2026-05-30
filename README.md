@@ -16,7 +16,7 @@ This will generate the space savings tables for both ResNet101 (TRL) and VGG19 (
 
 ## Table 1: ResNet101 with Tensor Regression Layers (TRL)
 
-**ResNet101 baseline:** 44,549,160 parameters | **FC head:** 2,049,000 parameters (4.6% of total)
+**ResNet101 baseline:** 44,549,160 parameters | **FC head:** 2,049,000 parameters (4of total)
 
 | Rank | Space Savings (%) | Total Space Savings (%) |
 |------|-------------------|-------------------------|
